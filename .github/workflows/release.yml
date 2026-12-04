@@ -1,0 +1,44 @@
+name: Release
+
+# Para publicar: atualize "version" e "download" no system.json, faça o commit
+# e envie uma tag igual à versão, por exemplo:
+#   git tag v1.1.0 && git push origin v1.1.0
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Conferir versão
+        run: |
+          VERSAO=$(node -p "require('./system.json').version")
+          if [ "v$VERSAO" != "$GITHUB_REF_NAME" ]; then
+            echo "A tag $GITHUB_REF_NAME não bate com a versão $VERSAO do system.json"; exit 1
+          fi
+
+      - name: Compilar compêndios
+        run: |
+          npm install --no-audit --no-fund
+          npm run pack
+
+      - name: Montar o zip
+        run: |
+          zip -r "exaa-simples-$GITHUB_REF_NAME.zip" \
+            system.json exaa-simples.mjs module templates lang styles packs \
+            README.md README_INSTALACAO.md LICENSE
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: exaa-simples-${{ github.ref_name }}.zip
+          generate_release_notes: true

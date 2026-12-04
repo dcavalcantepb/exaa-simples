@@ -1,0 +1,557 @@
+{
+  "_id": "bW70QGDQargsmN7H",
+  "name": "Regras para Pilotos",
+  "pages": [
+    {
+      "_id": "3FuFyOD3b8smG8Va",
+      "name": "Apresentação",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p class=\"exaa-chamada\">A Terra caiu em dez anos. Quando a humanidade precisa lutar, não envia um exército. Envia um <strong>Esquadrão</strong>.</p>\n<p>Os <strong>Pilotos</strong> são humanos geneticamente modificados com o <strong>Gene EXA</strong>, uma força alienígena que espreita sob a consciência, à espera de um instante de fraqueza. Só eles conseguem estabelecer o <strong>EXAlink</strong>: a conexão neural que une mente e máquina e transforma cada <strong>EXACOM</strong> em uma extensão do próprio corpo.</p>\n<p>Um RPG de panfleto sobre <strong>Pilotos</strong> de exoesqueletos ultratecnológicos, um <strong>Mutágeno</strong> alienígena e o preço do poder. Uma sessão, uma <strong>Missão</strong>, uma história.</p>\n<table class=\"exaa-tabela\"><tbody><tr><td><strong>3–6</strong> jogadores</td><td><strong>2–4h</strong> por sessão</td><td><strong>d6</strong> tipo de dado</td><td><strong>1×</strong> foco em one-shot</td></tr></tbody></table>\n<p><strong>Antes da Missão:</strong> EX:AA pode tratar de violência, perda e dilemas morais. Combinem limites, tom e temas; a diversão de todos vem primeiro.</p>\n<p class=\"exaa-credito\">Criado por <strong>Danilo Cavalcante</strong> em parceria com o grupo <strong>RPG Sério</strong>. Build 0.2 · nov/2026.</p></div>"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.3FuFyOD3b8smG8Va"
+    },
+    {
+      "_id": "ucotCyOsh6hsBTdj",
+      "name": "O Mundo após a Queda",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Ninguém sabe de onde vieram os <strong>Katachi</strong>. Sua nave viva e colossal pousou no Pacífico e espalhou drones e um <strong>Mutágeno</strong> que transforma a vida terrestre em monstruosidades. Em uma década, a humanidade perdeu o planeta e se refugiou em <strong>Geobunkers</strong>.</p>\n<p>A última esperança são os <strong>EXACOM</strong>, exoesqueletos de combate ligados a <strong>Pilotos</strong> portadores do <strong>Gene EXA</strong>. Vocês são esses <strong>Pilotos</strong>: a última linha de defesa da espécie.</p></div>"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.ucotCyOsh6hsBTdj"
+    },
+    {
+      "_id": "lBdTt2lguP8gVWW3",
+      "name": "Crie seu Piloto",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><ol>\n<li>Nome</li>\n<li>Atributos e Habilidades</li>\n<li>Defeito(s)</li>\n<li>Background</li>\n<li>Carga e equipamentos</li>\n<li>Núcleo do EXACOM</li>\n<li>Módulos do EXACOM</li>\n</ol></div>"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.lBdTt2lguP8gVWW3"
+    },
+    {
+      "_id": "GscpxxhKGl86nwGN",
+      "name": "Atributos e Habilidades",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Distribua <strong>3, 2, 2 e 1</strong> entre os <strong>Atributos</strong>. Nas <strong>Habilidades</strong>: uma em <strong>3</strong> (Especialista), três em <strong>2</strong> (Treinado) e três em <strong>1</strong> (Básico). As outras cinco ficam em <strong>0</strong>.</p>\n<table class=\"exaa-tabela\"><tbody><tr><td><strong>Físico</strong></td><td>força e resistência</td><td>Atletismo · Combate · Sobrevivência</td></tr><tr><td><strong>Agilidade</strong></td><td>reflexos e coordenação</td><td>Pontaria · Furtividade · Pilotagem</td></tr><tr><td><strong>Intelecto</strong></td><td>percepção e raciocínio</td><td>Percepção · Técnica · Medicina</td></tr><tr><td><strong>Vontade</strong></td><td>coragem e disciplina</td><td>Comando · Influência · Disciplina</td></tr></tbody></table></div>"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.GscpxxhKGl86nwGN"
+    },
+    {
+      "_id": "rWtvbAX4Txe3v4Jg",
+      "name": "Defeitos",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Escolha um. Se escolher um segundo, ganhe <strong>1 ponto</strong> (Básico) em uma <strong>Habilidade</strong> nova, que esteja em 0.</p>\n<ul>\n<li><strong>Assombrado</strong> — o passado te persegue</li>\n<li><strong>Instável</strong> — sem controle emocional</li>\n<li><strong>Arrogante</strong> — subestima os outros</li>\n<li><strong>Procurado</strong> — alguém caça você</li>\n<li><strong>Covarde</strong> — hesita no perigo</li>\n<li><strong>Teimoso</strong> — não sabe recuar</li>\n<li><strong>Ganancioso</strong> — quer riqueza ou poder</li>\n<li><strong>Viciado</strong> — depende de algo</li>\n<li><strong>Imprudente</strong> — age antes de pensar</li>\n<li><strong>Ingênuo</strong> — confia fácil</li>\n</ul></div>"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.rWtvbAX4Txe3v4Jg"
+    },
+    {
+      "_id": "35ix3VKi2yNY8uEC",
+      "name": "Background",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Três pilares: <strong>Origem</strong> (de onde você veio), <strong>Objetivo</strong> (o que você quer) e <strong>Revés</strong> (o que te impede). Uma breve descrição física é opcional.</p></div>"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.35ix3VKi2yNY8uEC"
+    },
+    {
+      "_id": "5ztlMApXLbRSlGi0",
+      "name": "Equipamento",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Escolha sua <strong>Carga</strong> antes da <strong>Missão</strong>; ela não muda até o fim. Cada item custa pontos conforme seu <strong>Porte</strong>, e a soma não pode passar da <strong>Carga</strong>. Você pode declarar itens quando precisar, desde que caibam.</p>\n<table class=\"exaa-tabela\"><tbody><tr><td><strong>Leve 3</strong></td><td>ágil e discreto</td></tr><tr><td><strong>Média 5</strong></td><td>equilibrado e versátil</td></tr><tr><td><strong>Pesada 7</strong></td><td>preparado, mas lento</td></tr></tbody></table>\n<p><strong>Porte:</strong> Leve 1 · Médio 2 · Pesado 3<br><strong>Tipos:</strong> Arma de Fogo · Arma Branca · Ferramenta · Proteção</p>\n<p><em>Ex.: Carga Média (5) = Arma de Fogo Pesada (3) + Proteção Leve (1) + Ferramenta Leve (1).</em></p>\n<p>Para armas, o <strong>Porte</strong> determina o <strong>Dano</strong>. Para proteções, a <strong>Redução de Dano</strong>. Ferramentas podem conceder vantagens em <strong>Testes</strong>.</p></div>"
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.5ztlMApXLbRSlGi0"
+    },
+    {
+      "_id": "JFgKsGwHdFFlYcAV",
+      "name": "Núcleo do EXACOM",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Os <strong>EXACOM</strong> (Exoesqueletos Adaptativos de Combate Multiterreno) têm cerca de 3 metros e são construídos ao redor de um <strong>Núcleo</strong> de biotecnologia <strong>Katachi</strong>. Há quatro <strong>Núcleos</strong>: <strong>Assalto</strong>, <strong>Reconhecimento</strong>, <strong>Engenharia</strong> e <strong>Liderança</strong>. Cada um potencializa um <strong>Atributo</strong>. Quando estiver pilotando, some os bônus do <strong>Núcleo</strong> aos <strong>Testes</strong>:</p>\n<table class=\"exaa-tabela\"><thead><tr><th>Núcleo</th><th>Atributo</th><th>Oposto</th></tr></thead><tbody><tr><td><strong>Assalto</strong></td><td>Físico</td><td>oposto a Engenharia</td></tr><tr><td><strong>Reconhecimento</strong></td><td>Agilidade</td><td>oposto a Liderança</td></tr><tr><td><strong>Engenharia</strong></td><td>Intelecto</td><td>oposto a Assalto</td></tr><tr><td><strong>Liderança</strong></td><td>Vontade</td><td>oposto a Reconhecimento</td></tr></tbody></table><table class=\"exaa-tabela\"><tbody><tr><td><strong>+2d</strong></td><td>Habilidades do seu Núcleo</td></tr><tr><td><strong>+1d</strong></td><td>dos dois Núcleos vizinhos</td></tr><tr><td><strong>+0d</strong></td><td>do Núcleo oposto</td></tr></tbody></table>\n<p><em>Ex.: Assalto dá +2d em Físico; +1d em Agilidade e Vontade.</em></p></div>"
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.JFgKsGwHdFFlYcAV"
+    },
+    {
+      "_id": "xY2J9q2hzescYM53",
+      "name": "Módulos",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>O <strong>EXACOM</strong> leva 4 <strong>Módulos</strong>, sem <strong>Carga</strong>; nas armas, <strong>Porte</strong> é <strong>Dano</strong>:</p>\n<ul>\n<li><strong>Arma Primária</strong> — de fogo ou branca; leve, média ou pesada.</li>\n<li><strong>Arma Secundária</strong> — reserva para emergências, geralmente leve.</li>\n<li><strong>Suporte</strong> — sensores, mobilidade, reparos ou interferência.</li>\n<li><strong>Blindagem</strong> — leve, média ou pesada; reduz o <strong>Dano</strong> recebido.</li>\n</ul></div>"
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.xY2J9q2hzescYM53"
+    },
+    {
+      "_id": "OK4RfP0J9Q02sIKG",
+      "name": "Testes de Habilidade",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Role os dados quando o desfecho for incerto e importar: narre a ação e escolha <strong>Atributo + Habilidade</strong>; o <strong>Operador</strong> valida.</p>\n<p>Role <strong>1d6 por ponto</strong>. Antes da rolagem, o <strong>Operador</strong> pode dar até <strong>±3d</strong> por vantagens e desvantagens. <strong>EXApoints</strong> entram a qualquer momento. Até 2 <strong>Pilotos</strong> podem ajudar, quando pertinente, contribuindo com <strong>+1d</strong> cada, dentro do limite de <strong>+3d</strong>.</p>\n<div class=\"exaa-caixa\">Leia SEMPRE o maior dado · máx. 10d</div>\n<table class=\"exaa-tabela\"><tbody><tr><td><strong>1</strong></td><td><strong>Falha crítica.</strong> Falha com complicação imediata.</td></tr><tr><td><strong>2–3</strong></td><td><strong>Falha.</strong> A ação falha ou a cena muda de rumo.</td></tr><tr><td><strong>4–5</strong></td><td><strong>Sucesso.</strong> Você consegue, mas paga um custo.</td></tr><tr><td><strong>6</strong></td><td><strong>Sucesso crítico.</strong> Sucesso com vantagem extra.</td></tr></tbody></table>\n<p>Com <strong>0 dados ou menos</strong>, role 2d6 e fique com o <strong>menor</strong>. Com <strong>EXApoints</strong>, role só os dados EXA; penalidades não os reduzem. <strong>Disputa</strong> entre <strong>Pilotos</strong>: vence o maior dado (empate: quem rolou mais; novo empate, refaz-se o <strong>Teste</strong>).</p></div>"
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.OK4RfP0J9Q02sIKG"
+    },
+    {
+      "_id": "WyXXF1LAjWZb35KK",
+      "name": "Golpes e Dano",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Ataque com <strong>Físico + Combate</strong> (corpo a corpo) ou <strong>Agilidade + Pontaria</strong> (à distância). Leia a tabela para determinar acerto e dano. A <strong>Ameaça</strong> rola a <strong>Periculosidade (P)</strong> e causa dano igual à <strong>Letalidade (L)</strong>; você causa dano igual ao <strong>Porte</strong> da arma:</p>\n<table class=\"exaa-tabela\"><tbody><tr><td><strong>6</strong></td><td>Porte +1 por 6 (máx. o dobro)</td></tr><tr><td><strong>4–5</strong></td><td>Porte da arma</td></tr><tr><td><strong>2–3</strong></td><td>1 de Dano (raspão)</td></tr><tr><td><strong>1</strong></td><td>nenhum Dano; a Ameaça pode revidar</td></tr></tbody></table>\n<p>Numa falha crítica, um único inimigo em alcance pode revidar: com 4+, causa 1 (+1 por 6) de dano. <strong>Cobertura</strong> e <strong>Habilidades</strong> (com <strong>Teste</strong>) podem tirar dados da <strong>Ameaça</strong>; <strong>Proteção</strong> e <strong>Blindagem</strong> reduzem o <strong>Dano</strong> até o mínimo de 1. Dentro do <strong>EXACOM</strong>, o dano vai para a máquina; fora dele, vai para você:</p>\n<table class=\"exaa-tabela\"><tbody><tr><td><strong>1</strong></td><td><strong>Leve</strong></td><td>ferimentos</td></tr><tr><td><strong>2</strong></td><td><strong>Grave</strong></td><td>sem Sobrecarga</td></tr><tr><td><strong>3</strong></td><td><strong>Fora de Ação</strong></td><td>Parada Total</td></tr></tbody></table>\n<p><strong>Fora de Ação</strong>, você pode morrer se for abandonado ou finalizado. Em <strong>Parada Total</strong>, o <strong>EXACOM</strong> pode ser destruído. <strong>Medicina</strong> e repouso curam <strong>Pilotos</strong>. <strong>Técnica</strong> repara <strong>EXACOM</strong> (reparar uma <strong>Parada Total</strong> demanda uma instalação adequada).</p></div>"
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.WyXXF1LAjWZb35KK"
+    },
+    {
+      "_id": "Tp2VosublUKYhNIq",
+      "name": "EXApoints e a Síndrome",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><ol>\n<li>Comece com <strong>3 EXApoints</strong> e <strong>0 Marcas</strong>: sempre somam 3.</li>\n<li>A qualquer momento, use <strong>1 EXApoint</strong> para somar <strong>+1d</strong> a um <strong>Teste</strong>. Use um dado de outra cor.</li>\n<li>Se esse dado mostrar <strong>1</strong>, o <strong>EXApoint</strong> se perde e vira <strong>1 Marca da Síndrome</strong>. Senão, ele continua com você.</li>\n<li>Cada <strong>Marca</strong> impõe <strong>−1d</strong> em todos os <strong>Testes</strong> seguintes.</li>\n<li>Longos descansos devolvem <strong>EXApoints</strong> e apagam <strong>Marcas</strong>.</li>\n</ol>\n<div class=\"exaa-caixa\"><p><strong>3 Marcas.</strong> Com 3 Marcas, o Gene EXA desperta. O Operador rola 1d6 em segredo: são as horas que restam até você virar um mutante assassino controlado por ele. Depois desse tempo, assuma um Piloto reserva ou vire a Central de comando, guiando os demais pelo rádio.</p></div></div>"
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.Tp2VosublUKYhNIq"
+    },
+    {
+      "_id": "IHnjwPyqscGTmBbW",
+      "name": "Sobrecarga",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Em sincronia com o <strong>EXACOM</strong>, um <strong>Piloto</strong> pode ir além dos limites do sistema. Depois de um <strong>Teste</strong> <strong>sem nenhum 6</strong>, force o <strong>Núcleo</strong>: gaste <strong>1 EXApoint</strong>, que é perdido instantaneamente, transforme um dado em <strong>6</strong> e receba <strong>1 Marca</strong> na hora. Com <strong>Dano Grave</strong>, no <strong>Piloto</strong> ou no <strong>EXACOM</strong>, não há <strong>Sobrecarga</strong>. Sem <strong>EXApoints</strong>, também não.</p></div>"
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.IHnjwPyqscGTmBbW"
+    },
+    {
+      "_id": "XFescNqJJL24RNof",
+      "name": "Ponto de Protagonismo",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<div class=\"exaa-regras\"><p>Traga seus <strong>Defeitos</strong> e seu <strong>Background</strong> para a cena e o <strong>Operador</strong> pode lhe conceder <strong>1 Ponto de Protagonismo</strong> (máx. 1 por vez). Gaste-o em um dos quatro tipos de <strong>Plot Twist</strong>:</p>\n<table class=\"exaa-tabela\"><tbody><tr><td><strong>Flashback</strong></td><td>Revele uma preparação feita antes da cena.</td></tr><tr><td><strong>Revelação</strong></td><td>Introduza um fato novo, sem contradizer a cena.</td></tr><tr><td><strong>Último Esforço</strong></td><td>Aja uma última vez antes das consequências finais.</td></tr><tr><td><strong>Contra Todas as Chances</strong></td><td>Anule, de forma épica, uma rolagem do <strong>Operador</strong>.</td></tr></tbody></table></div>"
+      },
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "exaa-simples",
+        "systemVersion": "1.1.0",
+        "createdTime": 1796428800000,
+        "modifiedTime": 1796428800000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bW70QGDQargsmN7H.XFescNqJJL24RNof"
+    }
+  ],
+  "folder": null,
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "exaa-simples",
+    "systemVersion": "1.1.0",
+    "createdTime": 1796428800000,
+    "modifiedTime": 1796428800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!bW70QGDQargsmN7H"
+}

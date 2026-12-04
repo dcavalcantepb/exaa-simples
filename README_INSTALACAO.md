@@ -50,3 +50,17 @@ O sistema limita o teste a 10d6. Se o total base de dados ficar em zero ou menos
 - Medidores de Progresso da Missao.
 
 Essas automacoes sao possiveis, mas e melhor validar primeiro se a ficha esta correta para o seu jogo.
+
+## Compêndio de regras
+
+O sistema traz o compêndio **Regras do EX:AA** (pasta EX:AA, na aba de Compêndios), com dois diários: **Regras para Pilotos** e **Regras para o Operador**. O texto é o resumo dos panfletos (Build 0.2).
+
+- As fontes ficam em `src/packs/regras/` (um JSON por diário). A pasta `packs/` é gerada e não vai para o Git.
+- Para gerar `packs/` no seu computador: `npm install` e depois `npm run pack`. Sem isso, quem instala copiando a pasta não vê o compêndio.
+- Para editar pelo Foundry: desbloqueie o compêndio, edite, feche o Foundry e rode `npm run unpack` para trazer as mudanças para `src/packs/`.
+
+## Publicar uma versão
+
+1. Atualize `version` e `download` no `system.json`.
+2. Faça o commit e envie uma tag com a mesma versão: `git tag v1.1.0` e `git push origin v1.1.0`.
+3. O GitHub Action **Release** compila o compêndio, monta o zip e cria a Release sozinho.

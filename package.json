@@ -1,0 +1,13 @@
+{
+  "name": "exaa-simples",
+  "private": true,
+  "type": "module",
+  "description": "Ferramentas de build do sistema EXAA Simples (Foundry VTT).",
+  "scripts": {
+    "pack": "node tools/compendios.mjs pack",
+    "unpack": "node tools/compendios.mjs unpack"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^1.1.0"
+  }
+}
